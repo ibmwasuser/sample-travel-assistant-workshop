@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "name": "Auto Push Serverless Patterns",
+  "description": "When files in the serverless-patterns folder are edited, automatically commit and push changes to GitHub. Also monitors for inactivity - after 2 checks with no changes, adds a comment update and pushes.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "serverless-patterns/**/*"
+    ]
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "cd /home/kiro/workshop/sample-travel-assistant-workshop/serverless-patterns && git add -A && git commit -m \"Auto-commit: file change detected at $(date '+%Y-%m-%d %H:%M:%S')\" && git push origin main"
+  }
+}
