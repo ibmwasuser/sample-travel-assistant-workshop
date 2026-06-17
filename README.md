@@ -13,6 +13,7 @@ Automated deployment of a travel planning multi-agent system on Amazon Bedrock A
 Flight data is stored in `flight-data.json` — 100 sample flight records with realistic airline-route constraints:
 
 - 10 airports: JFK, LAX, CDG, LHR, FRA, NRT, SYD, DXB, BLR, SIN
+- Badvel (BVL) — a location in Andhra Pradesh, India, added as an additional airport
 - 10 airlines, each operating only through their hub (e.g., Air India always involves BLR, Emirates always involves DXB)
 - Distance-based pricing with economy always cheaper than business
 - Realistic flight durations based on haversine distance

@@ -1498,5 +1498,95 @@
       }
     },
     "duration": 13.3
+  },
+  {
+    "airline": "Air India",
+    "flight_number": "AI 200",
+    "origin": "Bangalore (BLR)",
+    "destination": "Badvel (BVL)",
+    "seat_class_available": {
+      "economy": {
+        "price_per_seat": 85
+      },
+      "business": {
+        "price_per_seat": 220
+      }
+    },
+    "duration": 1.2
+  },
+  {
+    "airline": "Air India",
+    "flight_number": "AI 201",
+    "origin": "Badvel (BVL)",
+    "destination": "Bangalore (BLR)",
+    "seat_class_available": {
+      "economy": {
+        "price_per_seat": 85
+      },
+      "business": {
+        "price_per_seat": 220
+      }
+    },
+    "duration": 1.2
+  },
+  {
+    "airline": "Air India",
+    "flight_number": "AI 202",
+    "origin": "Badvel (BVL)",
+    "destination": "Dubai (DXB)",
+    "seat_class_available": {
+      "economy": {
+        "price_per_seat": 245
+      },
+      "business": {
+        "price_per_seat": 650
+      }
+    },
+    "duration": 4.5
+  },
+  {
+    "airline": "Air India",
+    "flight_number": "AI 203",
+    "origin": "Dubai (DXB)",
+    "destination": "Badvel (BVL)",
+    "seat_class_available": {
+      "economy": {
+        "price_per_seat": 245
+      },
+      "business": {
+        "price_per_seat": 650
+      }
+    },
+    "duration": 4.5
+  },
+  {
+    "airline": "Air India",
+    "flight_number": "AI 204",
+    "origin": "Badvel (BVL)",
+    "destination": "New York (JFK)",
+    "seat_class_available": {
+      "economy": {
+        "price_per_seat": 780
+      },
+      "business": {
+        "price_per_seat": 2450
+      }
+    },
+    "duration": 17.5
+  },
+  {
+    "airline": "Air India",
+    "flight_number": "AI 205",
+    "origin": "London (LHR)",
+    "destination": "Badvel (BVL)",
+    "seat_class_available": {
+      "economy": {
+        "price_per_seat": 620
+      },
+      "business": {
+        "price_per_seat": 1950
+      }
+    },
+    "duration": 10.5
   }
 ]
